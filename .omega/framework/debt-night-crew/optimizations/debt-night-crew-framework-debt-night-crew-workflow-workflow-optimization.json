@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/debt-night-crew.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/debt-night-crew.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "debt-night-crew-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "debt-night-crew-framework",
+            "role": "baseline",
+            "workflowId": "debt-night-crew-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/debt-night-crew-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "debt-night-crew-framework-debt-night-crew-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "debt-night-crew-framework",
+        "optimizer": "workflow",
+        "workflowId": "debt-night-crew-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/debt-night-crew-framework-debt-night-crew-workflow-workflow-eval.json"
+  ]
+}
